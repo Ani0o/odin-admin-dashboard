@@ -75,10 +75,32 @@ h1, h2, ul, p {
     list-style-type: none;
     display: flex;
     flex-flow: column nowrap;
-    gap: 3vh;
     font-size: 1.5rem;
+    font-weight: 600;
+    margin: 5px; 
     margin-top: 2rem;
-    margin-left: 5rem;
+}
+
+.nav-group-1 li img, .nav-group-2 li img {
+    height: 25px;
+}
+
+.nav-group-1 li p, .nav-group-2 li p {
+    display: inline;
+}
+
+.nav-group-1 li, .nav-group-2 li {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    padding: 10px;
+    padding-left: 25px;
+    border-radius: 10px;
+}
+
+.nav-group-1 li:hover, .nav-group-2 li:hover {
+    cursor: pointer;
+    background-color: rgb(13, 118, 179);
 }
 
 
