@@ -285,13 +285,36 @@ h2 {
 }
 
 .announcements-content {
+    color: rgb(67, 67, 67);
     background-color: white;
     padding: 30px;
     border-radius: 10px;
+    height: 300px;
 
     display: grid;
-    grid-template-rows: 1fr 1fr 1fr;
-    gap: 30px;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    gap: 5px;
+}
+
+.announcement {
+    padding: 0px 5px;
+}
+
+.announcement p:first-child {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.announcement p:last-child {
+    font-size: 0.9rem;
+    line-height: 1;
+    padding-top: 2px;
+}
+
+hr {
+    height: 0px;
+    width: 100%;
+    margin-top: 18px;
 }
 
 /* Trending section */
