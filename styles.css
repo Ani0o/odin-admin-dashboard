@@ -301,8 +301,9 @@ h2 {
 }
 
 .announcement p:first-child {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     font-weight: bold;
+    color: black;
 }
 
 .announcement p:last-child {
@@ -321,7 +322,7 @@ hr {
 
 .trending {
     display: grid;
-    grid-template-rows: 10vh 350px;
+    grid-template-rows: 10vh 355px;
     grid-template-columns: 1fr;
 }
 
@@ -333,4 +334,23 @@ hr {
     display: grid;
     grid-template-rows: 1fr 1fr 1fr 1fr;
     gap: 10px;
+}
+
+.trending-item {
+    display: flex;
+    gap: 20px;
+}
+
+.trending-item img {
+    height: 50px;
+}
+
+.trending-item div p:first-of-type {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.trending-item div p:last-of-type {
+    font-size: 0.95rem;
+    color: rgb(67, 67, 67);
 }
