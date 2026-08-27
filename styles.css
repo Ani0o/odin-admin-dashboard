@@ -149,6 +149,33 @@ h1, h2, ul, p {
     height: 50px;
 }
 
+/* User greet */
+
+.user-greet {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 50px;
+}
+
+.user-greet img {
+    height: 70px;
+}
+
+.user-greet div {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+}
+
+.user-greet div p:first-child {
+    font-size: 1rem;
+}
+
+.user-greet div p:last-child {
+    font-size: 1.6rem;
+}
+
 
 
 /* Main content elements */
